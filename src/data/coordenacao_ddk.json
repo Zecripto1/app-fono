@@ -1,0 +1,554 @@
+[
+  {
+    "id": "ddk-01",
+    "modulo": "coordenacao_ddk",
+    "nivel": "leve",
+    "titulo": "Repetição labial /pa/",
+    "textoVisual": "pa · pa · pa",
+    "silabas": [
+      "pa",
+      "pa",
+      "pa"
+    ],
+    "textoAudio": "Acompanhe o metrônomo e junte os dois lábios com firmeza antes de soltar cada sílaba no mesmo ritmo.",
+    "dicaFala": "Junte os dois lábios com firmeza antes de soltar cada sílaba, mantendo o ritmo igual.",
+    "audioNormal": "/media/audio/ddk-01_066c9b.mp3",
+    "audioLento": "/media/audio/ddk-01_066c9b.mp3"
+  },
+  {
+    "id": "ddk-02",
+    "modulo": "coordenacao_ddk",
+    "nivel": "leve",
+    "titulo": "Repetição labial /pe/",
+    "textoVisual": "pe · pe · pe",
+    "silabas": [
+      "pe",
+      "pe",
+      "pe"
+    ],
+    "textoAudio": "Acompanhe o metrônomo fechando bem os lábios no pê e abrindo no é nítido sem pressa.",
+    "dicaFala": "Feche bem os lábios no P e abra no É nítido, sem deixar o som escapar antes da hora.",
+    "audioNormal": "/media/audio/ddk-02_afd642.mp3",
+    "audioLento": "/media/audio/ddk-02_afd642.mp3"
+  },
+  {
+    "id": "ddk-03",
+    "modulo": "coordenacao_ddk",
+    "nivel": "leve",
+    "titulo": "Repetição labial /pi/",
+    "textoVisual": "pi · pi · pi",
+    "silabas": [
+      "pi",
+      "pi",
+      "pi"
+    ],
+    "textoAudio": "Siga o pulso visual alternando o fechamento rápido dos lábios com um sorriso leve na vogal i.",
+    "dicaFala": "Alterne o fechamento rápido dos lábios com um sorriso leve na vogal I.",
+    "audioNormal": "/media/audio/ddk-03_27a662.mp3",
+    "audioLento": "/media/audio/ddk-03_27a662.mp3"
+  },
+  {
+    "id": "ddk-04",
+    "modulo": "coordenacao_ddk",
+    "nivel": "leve",
+    "titulo": "Repetição labial /po/",
+    "textoVisual": "po · po · po",
+    "silabas": [
+      "po",
+      "po",
+      "po"
+    ],
+    "textoAudio": "Solte a pressão dos lábios no tempo do metrônomo abrindo para o ó redondo e firme.",
+    "dicaFala": "Solte a pressão dos lábios abrindo para o Ó bem redondo e firme.",
+    "audioNormal": "/media/audio/ddk-04_a749da.mp3",
+    "audioLento": "/media/audio/ddk-04_a749da.mp3"
+  },
+  {
+    "id": "ddk-05",
+    "modulo": "coordenacao_ddk",
+    "nivel": "leve",
+    "titulo": "Repetição labial /pu/",
+    "textoVisual": "pu · pu · pu",
+    "silabas": [
+      "pu",
+      "pu",
+      "pu"
+    ],
+    "textoAudio": "Projete os lábios em biquinho suave após a explosão seca do pê seguindo o metrônomo.",
+    "dicaFala": "Projete os lábios em biquinho suave após a explosão seca do P.",
+    "audioNormal": "/media/audio/ddk-05_c9aa53.mp3",
+    "audioLento": "/media/audio/ddk-05_c9aa53.mp3"
+  },
+  {
+    "id": "ddk-06",
+    "modulo": "coordenacao_ddk",
+    "nivel": "leve",
+    "titulo": "Repetição alveolar /ta/",
+    "textoVisual": "ta · ta · ta",
+    "silabas": [
+      "ta",
+      "ta",
+      "ta"
+    ],
+    "textoAudio": "Toque a ponta da língua logo atrás dos dentes de cima a cada sílaba mantendo o ritmo regular.",
+    "dicaFala": "Toque a ponta da língua logo atrás dos dentes de cima a cada sílaba, de forma ágil e nítida.",
+    "audioNormal": "/media/audio/ddk-06_651b49.mp3",
+    "audioLento": "/media/audio/ddk-06_651b49.mp3"
+  },
+  {
+    "id": "ddk-07",
+    "modulo": "coordenacao_ddk",
+    "nivel": "leve",
+    "titulo": "Repetição alveolar /te/",
+    "textoVisual": "te · te · te",
+    "silabas": [
+      "te",
+      "te",
+      "te"
+    ],
+    "textoAudio": "Articule com a ponta da língua leve e precisa mantendo as três sílabas exatamente iguais.",
+    "dicaFala": "Articule com a ponta da língua leve e precisa, mantendo as três sílabas iguais.",
+    "audioNormal": "/media/audio/ddk-07_a2e155.mp3",
+    "audioLento": "/media/audio/ddk-07_a2e155.mp3"
+  },
+  {
+    "id": "ddk-08",
+    "modulo": "coordenacao_ddk",
+    "nivel": "leve",
+    "titulo": "Repetição alveolar /ti/",
+    "textoVisual": "ti · ti · ti",
+    "silabas": [
+      "ti",
+      "ti",
+      "ti"
+    ],
+    "textoAudio": "Mantenha a ponta da língua seca atrás dos dentes superiores antes de soltar cada sílaba no pulso.",
+    "dicaFala": "Mantenha a língua seca atrás dos dentes superiores antes de soltar o I claro.",
+    "audioNormal": "/media/audio/ddk-08_1a3610.mp3",
+    "audioLento": "/media/audio/ddk-08_1a3610.mp3"
+  },
+  {
+    "id": "ddk-09",
+    "modulo": "coordenacao_ddk",
+    "nivel": "leve",
+    "titulo": "Repetição velar /ka/",
+    "textoVisual": "ka · ka · ka",
+    "silabas": [
+      "ka",
+      "ka",
+      "ka"
+    ],
+    "textoAudio": "Encoste o fundo da língua no céu da boca para produzir um som limpo e seco no ritmo do guia.",
+    "dicaFala": "Encoste o fundo da língua no céu da boca para produzir um som limpo e seco.",
+    "audioNormal": "/media/audio/ddk-09_a17244.mp3",
+    "audioLento": "/media/audio/ddk-09_a17244.mp3"
+  },
+  {
+    "id": "ddk-10",
+    "modulo": "coordenacao_ddk",
+    "nivel": "leve",
+    "titulo": "Repetição sonora /ba/",
+    "textoVisual": "ba · ba · ba",
+    "silabas": [
+      "ba",
+      "ba",
+      "ba"
+    ],
+    "textoAudio": "Una os lábios e ative a vibração vocal desde o início em cada sílaba acompanhando o metrônomo.",
+    "dicaFala": "Una os lábios e ative a vibração da garganta já no começo de cada sílaba.",
+    "audioNormal": "/media/audio/ddk-10_cf022b.mp3",
+    "audioLento": "/media/audio/ddk-10_cf022b.mp3"
+  },
+  {
+    "id": "ddk-11",
+    "modulo": "coordenacao_ddk",
+    "nivel": "moderado",
+    "titulo": "Alternância PA · TA",
+    "textoVisual": "pa · ta",
+    "silabas": [
+      "pa",
+      "ta"
+    ],
+    "textoAudio": "Alterne o fechamento dos lábios na primeira sílaba com o toque da ponta da língua na segunda.",
+    "dicaFala": "Alterne o fechamento firme dos lábios no PA com a ponta da língua atrás dos dentes no TA.",
+    "audioNormal": "/media/audio/ddk-11_c94a6a.mp3",
+    "audioLento": "/media/audio/ddk-11_c94a6a.mp3"
+  },
+  {
+    "id": "ddk-12",
+    "modulo": "coordenacao_ddk",
+    "nivel": "moderado",
+    "titulo": "Alternância TA · KA",
+    "textoVisual": "ta · ka",
+    "silabas": [
+      "ta",
+      "ka"
+    ],
+    "textoAudio": "Alterne rapidamente entre a ponta da língua nos dentes e o fundo da língua no céu da boca.",
+    "dicaFala": "Alterne entre a ponta da língua (TA) e o fundo da língua (KA) sem deixar os sons embolarem.",
+    "audioNormal": "/media/audio/ddk-12_320fcc.mp3",
+    "audioLento": "/media/audio/ddk-12_320fcc.mp3"
+  },
+  {
+    "id": "ddk-13",
+    "modulo": "coordenacao_ddk",
+    "nivel": "moderado",
+    "titulo": "Alternância PA · KA",
+    "textoVisual": "pa · ka",
+    "silabas": [
+      "pa",
+      "ka"
+    ],
+    "textoAudio": "Salte dos lábios fechados na frente para o fundo da língua atrás acompanhando a batida.",
+    "dicaFala": "Salte dos lábios fechados (PA) diretamente para o fundo da língua (KA).",
+    "audioNormal": "/media/audio/ddk-13_b8bfa6.mp3",
+    "audioLento": "/media/audio/ddk-13_b8bfa6.mp3"
+  },
+  {
+    "id": "ddk-14",
+    "modulo": "coordenacao_ddk",
+    "nivel": "moderado",
+    "titulo": "Alternância BA · DA",
+    "textoVisual": "ba · da",
+    "silabas": [
+      "ba",
+      "da"
+    ],
+    "textoAudio": "Mantenha a voz sonora o tempo todo enquanto alterna lábios e ponta da língua com precisão.",
+    "dicaFala": "Mantenha a voz sonora contínua enquanto alterna lábios (BA) e ponta da língua (DA).",
+    "audioNormal": "/media/audio/ddk-14_273f6c.mp3",
+    "audioLento": "/media/audio/ddk-14_273f6c.mp3"
+  },
+  {
+    "id": "ddk-15",
+    "modulo": "coordenacao_ddk",
+    "nivel": "moderado",
+    "titulo": "Alternância DA · GA",
+    "textoVisual": "da · ga",
+    "silabas": [
+      "da",
+      "ga"
+    ],
+    "textoAudio": "Articule com voz firme alternando a ponta e o fundo da língua sem acelerar o ritmo.",
+    "dicaFala": "Articule com voz firme alternando ponta da língua (DA) e fundo da língua (GA).",
+    "audioNormal": "/media/audio/ddk-15_919df6.mp3",
+    "audioLento": "/media/audio/ddk-15_919df6.mp3"
+  },
+  {
+    "id": "ddk-16",
+    "modulo": "coordenacao_ddk",
+    "nivel": "moderado",
+    "titulo": "Alternância MA · NA",
+    "textoVisual": "ma · na",
+    "silabas": [
+      "ma",
+      "na"
+    ],
+    "textoAudio": "Alterne o fechamento suave dos lábios com a ponta da língua no céu da boca mantendo som nasal claro.",
+    "dicaFala": "Feche os lábios no MA e apoie a ponta da língua no NA mantendo o som nasal nítido.",
+    "audioNormal": "/media/audio/ddk-16_68deff.mp3",
+    "audioLento": "/media/audio/ddk-16_68deff.mp3"
+  },
+  {
+    "id": "ddk-17",
+    "modulo": "coordenacao_ddk",
+    "nivel": "moderado",
+    "titulo": "Alternância FA · SA",
+    "textoVisual": "fa · sa",
+    "silabas": [
+      "fa",
+      "sa"
+    ],
+    "textoAudio": "Alterne o sopro nos lábios com o sopro entre os dentes mantendo cada vogal bem aberta.",
+    "dicaFala": "Diferencie o sopro no lábio inferior (FA) do sopro nos dentes da frente (SA).",
+    "audioNormal": "/media/audio/ddk-17_35d099.mp3",
+    "audioLento": "/media/audio/ddk-17_35d099.mp3"
+  },
+  {
+    "id": "ddk-18",
+    "modulo": "coordenacao_ddk",
+    "nivel": "moderado",
+    "titulo": "Alternância LA · RA",
+    "textoVisual": "la · ra",
+    "silabas": [
+      "la",
+      "ra"
+    ],
+    "textoAudio": "Alterne o apoio firme da língua no céu da boca com o toque vibrante leve da língua.",
+    "dicaFala": "Apoie a língua atrás dos dentes no LA e faça um toque rápido e vibrante no RA.",
+    "audioNormal": "/media/audio/ddk-18_2195fa.mp3",
+    "audioLento": "/media/audio/ddk-18_2195fa.mp3"
+  },
+  {
+    "id": "ddk-19",
+    "modulo": "coordenacao_ddk",
+    "nivel": "moderado",
+    "titulo": "Alternância PI · KI",
+    "textoVisual": "pi · ki",
+    "silabas": [
+      "pi",
+      "ki"
+    ],
+    "textoAudio": "Salte dos lábios fechados para o fundo da língua mantendo a vogal i bem definida no metrônomo.",
+    "dicaFala": "Salte dos lábios fechados no PI para o fundo da língua no KI sem acelerar.",
+    "audioNormal": "/media/audio/ddk-19_d12f92.mp3",
+    "audioLento": "/media/audio/ddk-19_d12f92.mp3"
+  },
+  {
+    "id": "ddk-20",
+    "modulo": "coordenacao_ddk",
+    "nivel": "moderado",
+    "titulo": "Alternância PO · TO",
+    "textoVisual": "po · to",
+    "silabas": [
+      "po",
+      "to"
+    ],
+    "textoAudio": "Mantenha os lábios arredondados na vogal ó enquanto alterna lábios e ponta da língua.",
+    "dicaFala": "Mantenha os lábios arredondados no Ó em ambas as sílabas, no tempo da batida.",
+    "audioNormal": "/media/audio/ddk-20_8a44c4.mp3",
+    "audioLento": "/media/audio/ddk-20_8a44c4.mp3"
+  },
+  {
+    "id": "ddk-21",
+    "modulo": "coordenacao_ddk",
+    "nivel": "avancado",
+    "titulo": "Tríade clássica PA · TA · KA",
+    "textoVisual": "pa · ta · ka",
+    "silabas": [
+      "pa",
+      "ta",
+      "ka"
+    ],
+    "textoAudio": "Articule a sequência clássica dos lábios para a ponta da língua e depois para o fundo no ritmo do metrônomo.",
+    "dicaFala": "Siga a ordem frente, meio e fundo da boca com precisão: PA, TA, KA.",
+    "audioNormal": "/media/audio/ddk-21_8f1f8b.mp3",
+    "audioLento": "/media/audio/ddk-21_8f1f8b.mp3"
+  },
+  {
+    "id": "ddk-22",
+    "modulo": "coordenacao_ddk",
+    "nivel": "avancado",
+    "titulo": "Tríade PE · TE · KE",
+    "textoVisual": "pe · te · ke",
+    "silabas": [
+      "pe",
+      "te",
+      "ke"
+    ],
+    "textoAudio": "Percorra as três posições articulatórias mantendo a vogal ê clara em todas as sílabas.",
+    "dicaFala": "Mantenha o timbre nítido do Ê enquanto alterna lábios, ponta e fundo da língua.",
+    "audioNormal": "/media/audio/ddk-22_1f7b26.mp3",
+    "audioLento": "/media/audio/ddk-22_1f7b26.mp3"
+  },
+  {
+    "id": "ddk-23",
+    "modulo": "coordenacao_ddk",
+    "nivel": "avancado",
+    "titulo": "Tríade PI · TI · KI",
+    "textoVisual": "pi · ti · ki",
+    "silabas": [
+      "pi",
+      "ti",
+      "ki"
+    ],
+    "textoAudio": "Articule cada sílaba com sorriso leve na vogal i sem deixar os pontos de contato falharem.",
+    "dicaFala": "Deixe cada explosão consoante bem definida antes da vogal I.",
+    "audioNormal": "/media/audio/ddk-23_ab5b11.mp3",
+    "audioLento": "/media/audio/ddk-23_ab5b11.mp3"
+  },
+  {
+    "id": "ddk-24",
+    "modulo": "coordenacao_ddk",
+    "nivel": "avancado",
+    "titulo": "Tríade PO · TO · KO",
+    "textoVisual": "po · to · ko",
+    "silabas": [
+      "po",
+      "to",
+      "ko"
+    ],
+    "textoAudio": "Sustente o arredondamento dos lábios na vogal ó durante toda a tríade no pulso do guia.",
+    "dicaFala": "Não perca a abertura arredondada da vogal Ó nas três posições.",
+    "audioNormal": "/media/audio/ddk-24_7b23f6.mp3",
+    "audioLento": "/media/audio/ddk-24_7b23f6.mp3"
+  },
+  {
+    "id": "ddk-25",
+    "modulo": "coordenacao_ddk",
+    "nivel": "avancado",
+    "titulo": "Tríade PU · TU · KU",
+    "textoVisual": "pu · tu · ku",
+    "silabas": [
+      "pu",
+      "tu",
+      "ku"
+    ],
+    "textoAudio": "Complete os três pontos articulatórios com biquinho suave na vogal u e ritmo estável.",
+    "dicaFala": "Separe claramente lábios, ponta e fundo da língua mantendo o biquinho no U.",
+    "audioNormal": "/media/audio/ddk-25_77ca8b.mp3",
+    "audioLento": "/media/audio/ddk-25_77ca8b.mp3"
+  },
+  {
+    "id": "ddk-26",
+    "modulo": "coordenacao_ddk",
+    "nivel": "avancado",
+    "titulo": "Tríade sonora BA · DA · GA",
+    "textoVisual": "ba · da · ga",
+    "silabas": [
+      "ba",
+      "da",
+      "ga"
+    ],
+    "textoAudio": "Mantenha a vibração sonora contínua da voz nos três pontos articulatórios sem tropeçar.",
+    "dicaFala": "Sinta a voz vibrar continuamente enquanto percorre lábios, ponta e fundo da língua.",
+    "audioNormal": "/media/audio/ddk-26_68267d.mp3",
+    "audioLento": "/media/audio/ddk-26_68267d.mp3"
+  },
+  {
+    "id": "ddk-27",
+    "modulo": "coordenacao_ddk",
+    "nivel": "avancado",
+    "titulo": "Tríade nasal e líquida MA · NA · LA",
+    "textoVisual": "ma · na · la",
+    "silabas": [
+      "ma",
+      "na",
+      "la"
+    ],
+    "textoAudio": "Alterne o fechamento labial e os dois apoios da língua com movimento suave e constante.",
+    "dicaFala": "Una os lábios no MA, apoie a língua no NA e eleve firme no LA.",
+    "audioNormal": "/media/audio/ddk-27_55cb1b.mp3",
+    "audioLento": "/media/audio/ddk-27_55cb1b.mp3"
+  },
+  {
+    "id": "ddk-28",
+    "modulo": "coordenacao_ddk",
+    "nivel": "avancado",
+    "titulo": "Tríade fricativa FA · SA · XA",
+    "textoVisual": "fa · sa · xa",
+    "silabas": [
+      "fa",
+      "sa",
+      "xa"
+    ],
+    "textoAudio": "Mude o ponto do sopro dos lábios para os dentes e depois para o chiado suave sem acelerar.",
+    "dicaFala": "Diferencie o sopro no lábio (FA), nos dentes (SA) e o chiado arredondado (XA).",
+    "audioNormal": "/media/audio/ddk-28_f23729.mp3",
+    "audioLento": "/media/audio/ddk-28_f23729.mp3"
+  },
+  {
+    "id": "ddk-29",
+    "modulo": "coordenacao_ddk",
+    "nivel": "avancado",
+    "titulo": "Encontros com R: PRA · TRA · KRA",
+    "textoVisual": "pra · tra · kra",
+    "silabas": [
+      "pra",
+      "tra",
+      "kra"
+    ],
+    "textoAudio": "Marque o toque vibrante leve da língua depois de cada consoante inicial acompanhando o metrônomo.",
+    "dicaFala": "Não omita o R vibrante no meio de nenhuma das três sílabas.",
+    "audioNormal": "/media/audio/ddk-29_7c8643.mp3",
+    "audioLento": "/media/audio/ddk-29_7c8643.mp3"
+  },
+  {
+    "id": "ddk-30",
+    "modulo": "coordenacao_ddk",
+    "nivel": "avancado",
+    "titulo": "Encontros com R: PRE · TRE · KRE",
+    "textoVisual": "pre · tre · kre",
+    "silabas": [
+      "pre",
+      "tre",
+      "kre"
+    ],
+    "textoAudio": "Articule cada encontro consonantal completo sem engolir o érre nem apressar o tempo.",
+    "dicaFala": "Fale no ritmo lento primeiro, marcando o toque leve da língua após P, T e K.",
+    "audioNormal": "/media/audio/ddk-30_b1d825.mp3",
+    "audioLento": "/media/audio/ddk-30_b1d825.mp3"
+  },
+  {
+    "id": "ddk-31",
+    "modulo": "coordenacao_ddk",
+    "nivel": "avancado",
+    "titulo": "Encontros com L: PLA · TLA · KLA",
+    "textoVisual": "pla · tla · kla",
+    "silabas": [
+      "pla",
+      "tla",
+      "kla"
+    ],
+    "textoAudio": "Eleve a ponta da língua com nitidez logo após cada oclusiva sem misturar os sons.",
+    "dicaFala": "Marque o L claro depois de cada consoante inicial mantendo a boca aberta no A.",
+    "audioNormal": "/media/audio/ddk-31_6159e4.mp3",
+    "audioLento": "/media/audio/ddk-31_6159e4.mp3"
+  },
+  {
+    "id": "ddk-32",
+    "modulo": "coordenacao_ddk",
+    "nivel": "avancado",
+    "titulo": "Encontros sonoros BRA · DRA · GRA",
+    "textoVisual": "bra · dra · gra",
+    "silabas": [
+      "bra",
+      "dra",
+      "gra"
+    ],
+    "textoAudio": "Sustente a voz firme nos encontros sonoros articulando todas as vibrações da língua.",
+    "dicaFala": "Combine voz sonora firme com o toque rápido do R em todas as sílabas.",
+    "audioNormal": "/media/audio/ddk-32_124d2e.mp3",
+    "audioLento": "/media/audio/ddk-32_124d2e.mp3"
+  },
+  {
+    "id": "ddk-33",
+    "modulo": "coordenacao_ddk",
+    "nivel": "avancado",
+    "titulo": "Encontros fricativos FLA · SLA · KLA",
+    "textoVisual": "fla · sla · kla",
+    "silabas": [
+      "fla",
+      "sla",
+      "kla"
+    ],
+    "textoAudio": "Passe do sopro para a elevação da língua em cada sílaba mantendo o compasso igual.",
+    "dicaFala": "Sopre suave no início e toque rápido a língua atrás dos dentes no L.",
+    "audioNormal": "/media/audio/ddk-33_89855b.mp3",
+    "audioLento": "/media/audio/ddk-33_89855b.mp3"
+  },
+  {
+    "id": "ddk-34",
+    "modulo": "coordenacao_ddk",
+    "nivel": "avancado",
+    "titulo": "Quadra PA · TA · KA · BA",
+    "textoVisual": "pa · ta · ka · ba",
+    "silabas": [
+      "pa",
+      "ta",
+      "ka",
+      "ba"
+    ],
+    "textoAudio": "Complete a sequência de quatro sílabas alternando sons secos e sonoros no ritmo do metrônomo.",
+    "dicaFala": "Respire leve antes de começar e mantenha o mesmo tempo nos quatro apoios.",
+    "audioNormal": "/media/audio/ddk-34_226ba7.mp3",
+    "audioLento": "/media/audio/ddk-34_226ba7.mp3"
+  },
+  {
+    "id": "ddk-35",
+    "modulo": "coordenacao_ddk",
+    "nivel": "avancado",
+    "titulo": "Quadra TA · KA · PA · DA",
+    "textoVisual": "ta · ka · pa · da",
+    "silabas": [
+      "ta",
+      "ka",
+      "pa",
+      "da"
+    ],
+    "textoAudio": "Percorra as quatro sílabas em ordem alternada articulando cada ponto com máxima nitidez.",
+    "dicaFala": "Mantenha a língua ágil e os lábios firmes sem atropelar nenhuma sílaba.",
+    "audioNormal": "/media/audio/ddk-35_1cad44.mp3",
+    "audioLento": "/media/audio/ddk-35_1cad44.mp3"
+  }
+]

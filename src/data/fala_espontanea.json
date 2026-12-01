@@ -1,0 +1,602 @@
+[
+  {
+    "id": "fe-01",
+    "modulo": "fala_espontanea",
+    "nivel": "leve",
+    "categoria": "Alimentação",
+    "titulo": "Café da manhã na mesa",
+    "imagem": "/media/img/cenas/cena_cafe_manha.webp",
+    "imagemQueryEn": "breakfast coffee bread table",
+    "perguntasGuia": [
+      "O que aparece sobre a mesa?",
+      "O que você mais gosta de comer pela manhã?",
+      "Com quem você costuma tomar café?"
+    ],
+    "duracaoAlvoSegundos": 30,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Fale em frases curtas e respire ao terminar cada resposta.",
+    "audioNormal": "/media/audio/fe-01_812e11.mp3",
+    "audioLento": "/media/audio/fe-01_812e11.mp3"
+  },
+  {
+    "id": "fe-02",
+    "modulo": "fala_espontanea",
+    "nivel": "leve",
+    "categoria": "Lazer e Natureza",
+    "titulo": "Passeio no parque",
+    "imagem": "/media/img/cenas/cena_passeio_parque.webp",
+    "imagemQueryEn": "people walking sunny park trees",
+    "perguntasGuia": [
+      "Como está o clima nessa cena?",
+      "O que as pessoas estão fazendo no parque?",
+      "O que você gosta de observar ao ar livre?"
+    ],
+    "duracaoAlvoSegundos": 30,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Mantenha o volume firme até a última palavra de cada frase.",
+    "audioNormal": "/media/audio/fe-02_812e11.mp3",
+    "audioLento": "/media/audio/fe-02_812e11.mp3"
+  },
+  {
+    "id": "fe-03",
+    "modulo": "fala_espontanea",
+    "nivel": "leve",
+    "categoria": "Casa e Rotina",
+    "titulo": "Regando as plantas na varanda",
+    "imagem": "/media/img/cenas/cena_regando_plantas.webp",
+    "imagemQueryEn": "watering potted plants balcony",
+    "perguntasGuia": [
+      "Que tipo de planta você vê na imagem?",
+      "Qual cuidado diário as plantas precisam?",
+      "Você tem alguma planta favorita em casa?"
+    ],
+    "duracaoAlvoSegundos": 30,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Articule os encontros PL de planta e BR de abrir com calma.",
+    "audioNormal": "/media/audio/fe-03_812e11.mp3",
+    "audioLento": "/media/audio/fe-03_812e11.mp3"
+  },
+  {
+    "id": "fe-04",
+    "modulo": "fala_espontanea",
+    "nivel": "leve",
+    "categoria": "Alimentação",
+    "titulo": "Barraca de frutas na feira",
+    "imagem": "/media/img/cenas/cena_feira_frutas.webp",
+    "imagemQueryEn": "fresh fruit market stall",
+    "perguntasGuia": [
+      "Quais frutas você identifica na barraca?",
+      "Como você escolhe frutas maduras?",
+      "Qual fruta não falta na sua cozinha?"
+    ],
+    "duracaoAlvoSegundos": 30,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Separe cada fruta citada com uma pequena pausa para puxar o ar.",
+    "audioNormal": "/media/audio/fe-04_812e11.mp3",
+    "audioLento": "/media/audio/fe-04_812e11.mp3"
+  },
+  {
+    "id": "fe-05",
+    "modulo": "fala_espontanea",
+    "nivel": "leve",
+    "categoria": "Família e Convivência",
+    "titulo": "Brincando com o cachorro",
+    "imagem": "/media/img/cenas/cena_cachorro_parque.webp",
+    "imagemQueryEn": "person playing with dog park",
+    "perguntasGuia": [
+      "Como é o cachorro que aparece na foto?",
+      "Onde eles estão brincando?",
+      "Que animal de estimação você acha mais alegre?"
+    ],
+    "duracaoAlvoSegundos": 30,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Sorria levemente ao falar para deixar a voz mais aberta e clara.",
+    "audioNormal": "/media/audio/fe-05_812e11.mp3",
+    "audioLento": "/media/audio/fe-05_812e11.mp3"
+  },
+  {
+    "id": "fe-06",
+    "modulo": "fala_espontanea",
+    "nivel": "leve",
+    "categoria": "Cidade e Serviços",
+    "titulo": "Vitrine da padaria",
+    "imagem": "/media/img/cenas/cena_vitrine_padaria.webp",
+    "imagemQueryEn": "artisan bakery bread display",
+    "perguntasGuia": [
+      "Que pães ou doces chamam atenção na vitrine?",
+      "Qual é o seu pedido favorito na padaria?",
+      "Em que horário você prefere ir à padaria?"
+    ],
+    "duracaoAlvoSegundos": 30,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Marque bem as consoantes finais sem abaixar o som no fim.",
+    "audioNormal": "/media/audio/fe-06_812e11.mp3",
+    "audioLento": "/media/audio/fe-06_812e11.mp3"
+  },
+  {
+    "id": "fe-07",
+    "modulo": "fala_espontanea",
+    "nivel": "leve",
+    "categoria": "Casa e Rotina",
+    "titulo": "Leitura na sala iluminada",
+    "imagem": "/media/img/cenas/cena_leitura_sala.webp",
+    "imagemQueryEn": "reading book cozy living room",
+    "perguntasGuia": [
+      "O que a pessoa está lendo ou segurando?",
+      "O ambiente parece calmo ou agitado?",
+      "Que assunto você gosta de ler ou assistir?"
+    ],
+    "duracaoAlvoSegundos": 30,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Use pausas naturais entre cada observação da foto.",
+    "audioNormal": "/media/audio/fe-07_812e11.mp3",
+    "audioLento": "/media/audio/fe-07_812e11.mp3"
+  },
+  {
+    "id": "fe-08",
+    "modulo": "fala_espontanea",
+    "nivel": "leve",
+    "categoria": "Lazer e Natureza",
+    "titulo": "Pôr do sol na praia",
+    "imagem": "/media/img/cenas/cena_praia_entardecer.webp",
+    "imagemQueryEn": "ocean beach sunset waves",
+    "perguntasGuia": [
+      "Quais cores aparecem no céu e no mar?",
+      "Que som você imagina ouvir nessa praia?",
+      "Você prefere praia de manhã ou no fim da tarde?"
+    ],
+    "duracaoAlvoSegundos": 30,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Sustente a vogal final de cada frase com apoio respiratório leve.",
+    "audioNormal": "/media/audio/fe-08_812e11.mp3",
+    "audioLento": "/media/audio/fe-08_812e11.mp3"
+  },
+  {
+    "id": "fe-09",
+    "modulo": "fala_espontanea",
+    "nivel": "leve",
+    "categoria": "Casa e Rotina",
+    "titulo": "Preparando uma salada",
+    "imagem": "/media/img/cenas/cena_preparando_salada.webp",
+    "imagemQueryEn": "chopping fresh vegetables kitchen",
+    "perguntasGuia": [
+      "Quais ingredientes estão sendo cortados?",
+      "Como você costuma temperar a salada?",
+      "Quem cozinha melhor na sua casa?"
+    ],
+    "duracaoAlvoSegundos": 30,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Fale devagar articulando cada sílaba dos ingredientes.",
+    "audioNormal": "/media/audio/fe-09_812e11.mp3",
+    "audioLento": "/media/audio/fe-09_812e11.mp3"
+  },
+  {
+    "id": "fe-10",
+    "modulo": "fala_espontanea",
+    "nivel": "leve",
+    "categoria": "Cidade e Serviços",
+    "titulo": "Esperando no ponto de ônibus",
+    "imagem": "/media/img/cenas/cena_ponto_onibus.webp",
+    "imagemQueryEn": "city bus stop passengers waiting",
+    "perguntasGuia": [
+      "O que as pessoas estão fazendo no ponto?",
+      "Como está a rua ao redor?",
+      "Qual transporte você usa com mais frequência?"
+    ],
+    "duracaoAlvoSegundos": 30,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Projete a voz para frente como se falasse com alguém ao seu lado.",
+    "audioNormal": "/media/audio/fe-10_812e11.mp3",
+    "audioLento": "/media/audio/fe-10_812e11.mp3"
+  },
+  {
+    "id": "fe-11",
+    "modulo": "fala_espontanea",
+    "nivel": "moderado",
+    "categoria": "Família e Convivência",
+    "titulo": "Almoço reunido em família",
+    "imagem": "/media/img/cenas/cena_almoco_familia.webp",
+    "imagemQueryEn": "family dinner table meal together",
+    "perguntasGuia": [
+      "Quem está reunido ao redor da mesa?",
+      "Que tipo de refeição parece ser?",
+      "O que torna um almoço de domingo especial para você?"
+    ],
+    "duracaoAlvoSegundos": 45,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Conte em três ou quatro blocos curtos, respirando entre cada ideia.",
+    "audioNormal": "/media/audio/fe-11_812e11.mp3",
+    "audioLento": "/media/audio/fe-11_812e11.mp3"
+  },
+  {
+    "id": "fe-12",
+    "modulo": "fala_espontanea",
+    "nivel": "moderado",
+    "categoria": "Cidade e Serviços",
+    "titulo": "Compras no supermercado",
+    "imagem": "/media/img/cenas/cena_compras_mercado.webp",
+    "imagemQueryEn": "grocery store shopping cart aisle",
+    "perguntasGuia": [
+      "Em qual corredor do mercado a cena acontece?",
+      "O que você vê nas prateleiras?",
+      "Como você organiza sua lista antes de comprar?"
+    ],
+    "duracaoAlvoSegundos": 45,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Evite emendar duas frases sem puxar o ar antes.",
+    "audioNormal": "/media/audio/fe-12_812e11.mp3",
+    "audioLento": "/media/audio/fe-12_812e11.mp3"
+  },
+  {
+    "id": "fe-13",
+    "modulo": "fala_espontanea",
+    "nivel": "moderado",
+    "categoria": "Lazer e Natureza",
+    "titulo": "Jardim florido pela manhã",
+    "imagem": "/media/img/cenas/cena_jardim_florido.webp",
+    "imagemQueryEn": "colorful flower garden morning",
+    "perguntasGuia": [
+      "Que cores e flores se destacam no jardim?",
+      "Que sensação esse lugar transmite?",
+      "Como seria uma caminhada tranquila nesse caminho?"
+    ],
+    "duracaoAlvoSegundos": 45,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Articule bem os encontros FL de flor e BR de brisa.",
+    "audioNormal": "/media/audio/fe-13_812e11.mp3",
+    "audioLento": "/media/audio/fe-13_812e11.mp3"
+  },
+  {
+    "id": "fe-14",
+    "modulo": "fala_espontanea",
+    "nivel": "moderado",
+    "categoria": "Casa e Rotina",
+    "titulo": "Cozinha organizada para o café",
+    "imagem": "/media/img/cenas/cena_cafe_xicara.webp",
+    "imagemQueryEn": "espresso coffee pouring cup cafe",
+    "perguntasGuia": [
+      "O que está acontecendo com a xícara na foto?",
+      "Qual é a temperatura ideal do café para você?",
+      "Como você prepara ou pede seu café preferido?"
+    ],
+    "duracaoAlvoSegundos": 45,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Mantenha o ritmo estável, sem acelerar quando estiver animado.",
+    "audioNormal": "/media/audio/fe-14_812e11.mp3",
+    "audioLento": "/media/audio/fe-14_812e11.mp3"
+  },
+  {
+    "id": "fe-15",
+    "modulo": "fala_espontanea",
+    "nivel": "moderado",
+    "categoria": "Cidade e Serviços",
+    "titulo": "Balcão de farmácia",
+    "imagem": "/media/img/cenas/cena_balcao_farmacia.webp",
+    "imagemQueryEn": "pharmacy counter pharmacist medicine",
+    "perguntasGuia": [
+      "Quem aparece atendendo atrás do balcão?",
+      "O que o cliente costuma perguntar ali?",
+      "Que cuidados ajudam na hora de pedir um medicamento?"
+    ],
+    "duracaoAlvoSegundos": 45,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Fale como se estivesse explicando seu pedido ao atendente com clareza.",
+    "audioNormal": "/media/audio/fe-15_812e11.mp3",
+    "audioLento": "/media/audio/fe-15_812e11.mp3"
+  },
+  {
+    "id": "fe-16",
+    "modulo": "fala_espontanea",
+    "nivel": "moderado",
+    "categoria": "Família e Convivência",
+    "titulo": "Conversa ao telefone em casa",
+    "imagem": "/media/img/cenas/cena_conversa_telefone.webp",
+    "imagemQueryEn": "person talking on phone home",
+    "perguntasGuia": [
+      "Com quem essa pessoa pode estar falando?",
+      "Como está a expressão do rosto dela?",
+      "O que você faz para ser bem compreendido ao telefone?"
+    ],
+    "duracaoAlvoSegundos": 45,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Capriche na articulação das consoantes iniciais de cada palavra.",
+    "audioNormal": "/media/audio/fe-16_812e11.mp3",
+    "audioLento": "/media/audio/fe-16_812e11.mp3"
+  },
+  {
+    "id": "fe-17",
+    "modulo": "fala_espontanea",
+    "nivel": "moderado",
+    "categoria": "Lazer e Natureza",
+    "titulo": "Ciclista na ciclovia",
+    "imagem": "/media/img/cenas/cena_ciclista_parque.webp",
+    "imagemQueryEn": "person riding bicycle park path",
+    "perguntasGuia": [
+      "Por onde o ciclista está pedalando?",
+      "Que cuidados de segurança você observa?",
+      "Você gosta de caminhar ou pedalar em ciclovias?"
+    ],
+    "duracaoAlvoSegundos": 45,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Faça pequenas pausas a cada quatro ou cinco palavras.",
+    "audioNormal": "/media/audio/fe-17_812e11.mp3",
+    "audioLento": "/media/audio/fe-17_812e11.mp3"
+  },
+  {
+    "id": "fe-18",
+    "modulo": "fala_espontanea",
+    "nivel": "moderado",
+    "categoria": "Alimentação",
+    "titulo": "Mesa de restaurante",
+    "imagem": "/media/img/cenas/cena_mesa_restaurante.webp",
+    "imagemQueryEn": "restaurant dining table plates",
+    "perguntasGuia": [
+      "Como a mesa do restaurante está arrumada?",
+      "O que você pediria nesse lugar?",
+      "Como você costuma fazer seu pedido ao garçom?"
+    ],
+    "duracaoAlvoSegundos": 45,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Use uma voz firme e acolhedora, como em um restaurante movimentado.",
+    "audioNormal": "/media/audio/fe-18_812e11.mp3",
+    "audioLento": "/media/audio/fe-18_812e11.mp3"
+  },
+  {
+    "id": "fe-19",
+    "modulo": "fala_espontanea",
+    "nivel": "moderado",
+    "categoria": "Casa e Rotina",
+    "titulo": "Arrumando a estante de livros",
+    "imagem": "/media/img/cenas/cena_estante_livros.webp",
+    "imagemQueryEn": "bookshelf books library home",
+    "perguntasGuia": [
+      "O que chama atenção nessa estante?",
+      "Qual assunto ou história te interessa mais?",
+      "Como você organiza seus objetos favoritos?"
+    ],
+    "duracaoAlvoSegundos": 45,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Pronuncie bem o L e o R no final das palavras.",
+    "audioNormal": "/media/audio/fe-19_812e11.mp3",
+    "audioLento": "/media/audio/fe-19_812e11.mp3"
+  },
+  {
+    "id": "fe-20",
+    "modulo": "fala_espontanea",
+    "nivel": "moderado",
+    "categoria": "Cidade e Serviços",
+    "titulo": "Rua arborizada de bairro",
+    "imagem": "/media/img/cenas/cena_rua_arborizada.webp",
+    "imagemQueryEn": "tree lined neighborhood street sidewalk",
+    "perguntasGuia": [
+      "Descreva os prédios, árvores e calçada da rua.",
+      "O movimento parece tranquilo ou intenso?",
+      "O que você mais gosta no bairro onde mora?"
+    ],
+    "duracaoAlvoSegundos": 45,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Sustente o ar até o fim de cada descrição sem baixar o tom.",
+    "audioNormal": "/media/audio/fe-20_812e11.mp3",
+    "audioLento": "/media/audio/fe-20_812e11.mp3"
+  },
+  {
+    "id": "fe-21",
+    "modulo": "fala_espontanea",
+    "nivel": "avancado",
+    "categoria": "Cidade e Serviços",
+    "titulo": "Consulta no consultório",
+    "imagem": "/media/img/cenas/cena_consulta_clinica.webp",
+    "imagemQueryEn": "doctor talking with patient clinic",
+    "perguntasGuia": [
+      "O que o profissional e o paciente estão fazendo?",
+      "Como você se prepara antes de uma consulta médica?",
+      "Quais informações importantes você gosta de relatar?"
+    ],
+    "duracaoAlvoSegundos": 60,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Conte uma pequena história de até um minuto respeitando as pausas respiratórias.",
+    "audioNormal": "/media/audio/fe-21_812e11.mp3",
+    "audioLento": "/media/audio/fe-21_812e11.mp3"
+  },
+  {
+    "id": "fe-22",
+    "modulo": "fala_espontanea",
+    "nivel": "avancado",
+    "categoria": "Lazer e Natureza",
+    "titulo": "Piquenique no gramado",
+    "imagem": "/media/img/cenas/cena_piquenique_gramado.webp",
+    "imagemQueryEn": "family picnic blanket park grass",
+    "perguntasGuia": [
+      "O que está espalhado sobre a toalha no gramado?",
+      "Quem está aproveitando esse momento?",
+      "Como você planejaria um passeio de fim de semana assim?"
+    ],
+    "duracaoAlvoSegundos": 60,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Descreva em etapas: primeiro o lugar, depois os objetos e por fim a sua opinião.",
+    "audioNormal": "/media/audio/fe-22_812e11.mp3",
+    "audioLento": "/media/audio/fe-22_812e11.mp3"
+  },
+  {
+    "id": "fe-23",
+    "modulo": "fala_espontanea",
+    "nivel": "avancado",
+    "categoria": "Família e Convivência",
+    "titulo": "Crianças pintando e desenhando",
+    "imagem": "/media/img/cenas/cena_desenho_mesa.webp",
+    "imagemQueryEn": "children drawing colored pencils table",
+    "perguntasGuia": [
+      "Quais materiais estão em cima da mesa?",
+      "O que as crianças estão criando?",
+      "Que atividade manual ou artística você já praticou?"
+    ],
+    "duracaoAlvoSegundos": 60,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Mantenha a velocidade moderada para não engolir sílabas em frases longas.",
+    "audioNormal": "/media/audio/fe-23_812e11.mp3",
+    "audioLento": "/media/audio/fe-23_812e11.mp3"
+  },
+  {
+    "id": "fe-24",
+    "modulo": "fala_espontanea",
+    "nivel": "avancado",
+    "categoria": "Cidade e Serviços",
+    "titulo": "Estação de trem movimentada",
+    "imagem": "/media/img/cenas/cena_estacao_trem.webp",
+    "imagemQueryEn": "train station platform passenger train",
+    "perguntasGuia": [
+      "O que acontece na plataforma da estação?",
+      "Para onde os passageiros parecem estar indo?",
+      "Conte alguma viagem de trem ou ônibus que você lembra bem."
+    ],
+    "duracaoAlvoSegundos": 60,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Puxe o ar pelo nariz a cada duas frases para sustentar o fôlego por 60 segundos.",
+    "audioNormal": "/media/audio/fe-24_812e11.mp3",
+    "audioLento": "/media/audio/fe-24_812e11.mp3"
+  },
+  {
+    "id": "fe-25",
+    "modulo": "fala_espontanea",
+    "nivel": "avancado",
+    "categoria": "Alimentação",
+    "titulo": "Cozinhando em família",
+    "imagem": "/media/img/cenas/cena_cozinhando_juntos.webp",
+    "imagemQueryEn": "cooking together kitchen vegetables",
+    "perguntasGuia": [
+      "Quem está participando do preparo na cozinha?",
+      "Que prato eles parecem estar fazendo?",
+      "Qual é a sua receita ou prato preferido para preparar?"
+    ],
+    "duracaoAlvoSegundos": 60,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Articule com nitidez os verbos de ação e o final de cada frase.",
+    "audioNormal": "/media/audio/fe-25_812e11.mp3",
+    "audioLento": "/media/audio/fe-25_812e11.mp3"
+  },
+  {
+    "id": "fe-26",
+    "modulo": "fala_espontanea",
+    "nivel": "avancado",
+    "categoria": "Lazer e Natureza",
+    "titulo": "Montanhas ao amanhecer",
+    "imagem": "/media/img/cenas/cena_montanhas_amanhecer.webp",
+    "imagemQueryEn": "mountain landscape sunrise mist",
+    "perguntasGuia": [
+      "Como é a paisagem das montanhas e da neblina?",
+      "Que sensação o nascer do sol traz nessa foto?",
+      "Que lugar da natureza você gostaria de visitar?"
+    ],
+    "duracaoAlvoSegundos": 60,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Aproveite o ritmo calmo da paisagem para falar sem pressa.",
+    "audioNormal": "/media/audio/fe-26_812e11.mp3",
+    "audioLento": "/media/audio/fe-26_812e11.mp3"
+  },
+  {
+    "id": "fe-27",
+    "modulo": "fala_espontanea",
+    "nivel": "avancado",
+    "categoria": "Casa e Rotina",
+    "titulo": "Tarde chuvosa na janela",
+    "imagem": "/media/img/cenas/cena_chuva_janela.webp",
+    "imagemQueryEn": "raindrops on window glass cozy",
+    "perguntasGuia": [
+      "O que você observa através do vidro da janela?",
+      "O que muda na sua rotina em dias de chuva?",
+      "Qual atividade tranquila combina com uma tarde chuvosa?"
+    ],
+    "duracaoAlvoSegundos": 60,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Marque os encontros consonantais como TR de através e VR de vidro.",
+    "audioNormal": "/media/audio/fe-27_812e11.mp3",
+    "audioLento": "/media/audio/fe-27_812e11.mp3"
+  },
+  {
+    "id": "fe-28",
+    "modulo": "fala_espontanea",
+    "nivel": "avancado",
+    "categoria": "Cidade e Serviços",
+    "titulo": "Livraria ou biblioteca calma",
+    "imagem": "/media/img/cenas/cena_livraria_calma.webp",
+    "imagemQueryEn": "bookstore shelves people browsing",
+    "perguntasGuia": [
+      "Como é o interior desse espaço com livros?",
+      "O que as pessoas costumam procurar ali?",
+      "Qual história ou tema você recomendaria a um amigo?"
+    ],
+    "duracaoAlvoSegundos": 60,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Use pausas estratégicas antes de dar detalhes ou exemplos.",
+    "audioNormal": "/media/audio/fe-28_812e11.mp3",
+    "audioLento": "/media/audio/fe-28_812e11.mp3"
+  },
+  {
+    "id": "fe-29",
+    "modulo": "fala_espontanea",
+    "nivel": "avancado",
+    "categoria": "Família e Convivência",
+    "titulo": "Música em roda de amigos",
+    "imagem": "/media/img/cenas/cena_musica_violao.webp",
+    "imagemQueryEn": "acoustic guitar playing friends music",
+    "perguntasGuia": [
+      "Qual instrumento musical aparece na cena?",
+      "Como as pessoas ao redor reagem à música?",
+      "Que estilo musical traz boas lembranças para você?"
+    ],
+    "duracaoAlvoSegundos": 60,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Mantenha a voz projetada e expressiva durante todo o relato.",
+    "audioNormal": "/media/audio/fe-29_812e11.mp3",
+    "audioLento": "/media/audio/fe-29_812e11.mp3"
+  },
+  {
+    "id": "fe-30",
+    "modulo": "fala_espontanea",
+    "nivel": "avancado",
+    "categoria": "Lazer e Natureza",
+    "titulo": "Barcos no lago tranquilo",
+    "imagem": "/media/img/cenas/cena_barcos_lago.webp",
+    "imagemQueryEn": "wooden rowboats calm lake",
+    "perguntasGuia": [
+      "Quantos barcos e detalhes você vê na água?",
+      "Como está o reflexo e a luz ao redor do lago?",
+      "Conte como seria um passeio relaxante nesse lugar."
+    ],
+    "duracaoAlvoSegundos": 60,
+    "textoVisual": "Observe a foto e responda às perguntas com calma, usando pausas para respirar.",
+    "textoAudio": "Observe a foto com calma e conte o que está acontecendo, fazendo pausas para respirar.",
+    "dicaFala": "Encerre cada frase mantendo a mesma energia vocal do início.",
+    "audioNormal": "/media/audio/fe-30_812e11.mp3",
+    "audioLento": "/media/audio/fe-30_812e11.mp3"
+  }
+]

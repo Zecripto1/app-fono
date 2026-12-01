@@ -1,0 +1,418 @@
+[
+  {
+    "id": "vf-01",
+    "modulo": "voz_folego",
+    "nivel": "leve",
+    "subtipo": "sustentada",
+    "titulo": "Vogal sustentada /a/ (5s)",
+    "textoVisual": "/a/",
+    "vogais": [
+      "a"
+    ],
+    "metaSegundos": 5,
+    "textoAudio": "Inspire sem erguer os ombros e sustente a vogal á firme por cinco segundos.",
+    "dicaFala": "Abra bem a boca, relaxe a mandíbula e solte o ar de forma contínua, sem forçar a garganta.",
+    "audioNormal": "/media/audio/vf-01_a0693f.mp3",
+    "audioLento": "/media/audio/vf-01_a0693f.mp3"
+  },
+  {
+    "id": "vf-02",
+    "modulo": "voz_folego",
+    "nivel": "leve",
+    "subtipo": "sustentada",
+    "titulo": "Vogal sustentada /e/ (5s)",
+    "textoVisual": "/e/",
+    "vogais": [
+      "e"
+    ],
+    "metaSegundos": 5,
+    "textoAudio": "Puxe o ar pelo nariz e sustente a vogal ê estável por cinco segundos.",
+    "dicaFala": "Afaste suavemente os cantos dos lábios e mantenha um volume confortável do início ao fim.",
+    "audioNormal": "/media/audio/vf-02_31bae7.mp3",
+    "audioLento": "/media/audio/vf-02_31bae7.mp3"
+  },
+  {
+    "id": "vf-03",
+    "modulo": "voz_folego",
+    "nivel": "leve",
+    "subtipo": "sustentada",
+    "titulo": "Vogal sustentada /i/ (5s)",
+    "textoVisual": "/i/",
+    "vogais": [
+      "i"
+    ],
+    "metaSegundos": 5,
+    "textoAudio": "Inspire com calma e mantenha o som claro da vogal i por cinco segundos.",
+    "dicaFala": "Esboce um sorriso leve e projete a voz para a frente sem tensionar o pescoço.",
+    "audioNormal": "/media/audio/vf-03_c0ae85.mp3",
+    "audioLento": "/media/audio/vf-03_c0ae85.mp3"
+  },
+  {
+    "id": "vf-04",
+    "modulo": "voz_folego",
+    "nivel": "leve",
+    "subtipo": "sustentada",
+    "titulo": "Vogal sustentada /o/ (6s)",
+    "textoVisual": "/o/",
+    "vogais": [
+      "o"
+    ],
+    "metaSegundos": 6,
+    "textoAudio": "Encha os pulmões sem pressa e emita a vogal ô redonda por seis segundos.",
+    "dicaFala": "Arredonde os lábios suavemente e mantenha a língua relaxada no assoalho da boca.",
+    "audioNormal": "/media/audio/vf-04_49dd51.mp3",
+    "audioLento": "/media/audio/vf-04_49dd51.mp3"
+  },
+  {
+    "id": "vf-05",
+    "modulo": "voz_folego",
+    "nivel": "leve",
+    "subtipo": "sustentada",
+    "titulo": "Vogal sustentada /u/ (6s)",
+    "textoVisual": "/u/",
+    "vogais": [
+      "u"
+    ],
+    "metaSegundos": 6,
+    "textoAudio": "Inspire tranquilo e sustente a vogal u macia e firme por seis segundos.",
+    "dicaFala": "Projete os lábios em biquinho leve e controle a saída lenta do ar.",
+    "audioNormal": "/media/audio/vf-05_90a5a2.mp3",
+    "audioLento": "/media/audio/vf-05_90a5a2.mp3"
+  },
+  {
+    "id": "vf-06",
+    "modulo": "voz_folego",
+    "nivel": "leve",
+    "subtipo": "sustentada",
+    "titulo": "Fricativa /s/ contínua (5s)",
+    "textoVisual": "/s/",
+    "vogais": [
+      "s"
+    ],
+    "metaSegundos": 5,
+    "textoAudio": "Respire fundo e solte um sopro fino no som do ésse por cinco segundos.",
+    "dicaFala": "Aproxime os dentes suavemente e deixe o ar escapar em fio fino e constante.",
+    "audioNormal": "/media/audio/vf-06_fc522b.mp3",
+    "audioLento": "/media/audio/vf-06_fc522b.mp3"
+  },
+  {
+    "id": "vf-07",
+    "modulo": "voz_folego",
+    "nivel": "leve",
+    "subtipo": "sustentada",
+    "titulo": "Fricativa /z/ vibrada (5s)",
+    "textoVisual": "/z/",
+    "vogais": [
+      "z"
+    ],
+    "metaSegundos": 5,
+    "textoAudio": "Puxe o ar pelo nariz e sustente o zumbido leve do zê por cinco segundos.",
+    "dicaFala": "Sinta a vibração suave na garganta e na ponta da língua mantendo o sopro igual.",
+    "audioNormal": "/media/audio/vf-07_e01c46.mp3",
+    "audioLento": "/media/audio/vf-07_e01c46.mp3"
+  },
+  {
+    "id": "vf-08",
+    "modulo": "voz_folego",
+    "nivel": "leve",
+    "subtipo": "sustentada",
+    "titulo": "Fricativa /f/ suave (6s)",
+    "textoVisual": "/f/",
+    "vogais": [
+      "f"
+    ],
+    "metaSegundos": 6,
+    "textoAudio": "Encha os pulmões devagar e mantenha o sopro do éfe por seis segundos.",
+    "dicaFala": "Encoste levemente os dentes de cima no lábio inferior e controle o fluxo de ar.",
+    "audioNormal": "/media/audio/vf-08_031b77.mp3",
+    "audioLento": "/media/audio/vf-08_031b77.mp3"
+  },
+  {
+    "id": "vf-09",
+    "modulo": "voz_folego",
+    "nivel": "leve",
+    "subtipo": "sustentada",
+    "titulo": "Fricativa /v/ vibrada (6s)",
+    "textoVisual": "/v/",
+    "vogais": [
+      "v"
+    ],
+    "metaSegundos": 6,
+    "textoAudio": "Inspire sem pressa e sustente o som vibrado do vê por seis segundos.",
+    "dicaFala": "Use o mesmo apoio suave do lábio com os dentes, ativando a vibração vocal constante.",
+    "audioNormal": "/media/audio/vf-09_489ca8.mp3",
+    "audioLento": "/media/audio/vf-09_489ca8.mp3"
+  },
+  {
+    "id": "vf-10",
+    "modulo": "voz_folego",
+    "nivel": "moderado",
+    "subtipo": "sustentada",
+    "titulo": "Vogal sustentada /a/ (8s)",
+    "textoVisual": "/a/ · 8s",
+    "vogais": [
+      "a"
+    ],
+    "metaSegundos": 8,
+    "textoAudio": "Tome ar com calma e sustente a vogal á limpa e estável por oito segundos.",
+    "dicaFala": "Distribua o ar aos poucos desde o primeiro segundo para não faltar fôlego no fim.",
+    "audioNormal": "/media/audio/vf-10_c1703d.mp3",
+    "audioLento": "/media/audio/vf-10_c1703d.mp3"
+  },
+  {
+    "id": "vf-11",
+    "modulo": "voz_folego",
+    "nivel": "moderado",
+    "subtipo": "sustentada",
+    "titulo": "Vogal sustentada /o/ (8s)",
+    "textoVisual": "/o/ · 8s",
+    "vogais": [
+      "o"
+    ],
+    "metaSegundos": 8,
+    "textoAudio": "Inspire pelo nariz e mantenha a vogal ô redonda e constante por oito segundos.",
+    "dicaFala": "Mantenha os ombros baixos e o volume uniforme do começo até o último segundo.",
+    "audioNormal": "/media/audio/vf-11_11e2ce.mp3",
+    "audioLento": "/media/audio/vf-11_11e2ce.mp3"
+  },
+  {
+    "id": "vf-12",
+    "modulo": "voz_folego",
+    "nivel": "moderado",
+    "subtipo": "sustentada",
+    "titulo": "Fricativa /s/ prolongada (9s)",
+    "textoVisual": "/s/ · 9s",
+    "vogais": [
+      "s"
+    ],
+    "metaSegundos": 9,
+    "textoAudio": "Encha os pulmões devagar e sustente o sopro fino do ésse por nove segundos.",
+    "dicaFala": "Evite soltar muito ar no começo; mantenha um fio fino e contínuo.",
+    "audioNormal": "/media/audio/vf-12_122038.mp3",
+    "audioLento": "/media/audio/vf-12_122038.mp3"
+  },
+  {
+    "id": "vf-13",
+    "modulo": "voz_folego",
+    "nivel": "moderado",
+    "subtipo": "sustentada",
+    "titulo": "Fricativa /z/ prolongada (9s)",
+    "textoVisual": "/z/ · 9s",
+    "vogais": [
+      "z"
+    ],
+    "metaSegundos": 9,
+    "textoAudio": "Inspire tranquilo e sustente o som vibrado do zê sem oscilar por nove segundos.",
+    "dicaFala": "Mantenha a vibração suave na ponta da língua e não aperte o pescoço.",
+    "audioNormal": "/media/audio/vf-13_004f20.mp3",
+    "audioLento": "/media/audio/vf-13_004f20.mp3"
+  },
+  {
+    "id": "vf-14",
+    "modulo": "voz_folego",
+    "nivel": "moderado",
+    "subtipo": "transicao",
+    "titulo": "Transição a → e → i",
+    "textoVisual": "a → e → i",
+    "vogais": [
+      "a",
+      "e",
+      "i"
+    ],
+    "metaSegundos": 6,
+    "textoAudio": "Inspire fundo e deslize continuamente de á para ê e depois para i, em um só fôlego.",
+    "dicaFala": "Mude apenas o formato da boca entre as vogais sem interromper o som.",
+    "audioNormal": "/media/audio/vf-14_bb0764.mp3",
+    "audioLento": "/media/audio/vf-14_bb0764.mp3"
+  },
+  {
+    "id": "vf-15",
+    "modulo": "voz_folego",
+    "nivel": "moderado",
+    "subtipo": "transicao",
+    "titulo": "Transição a → o → u",
+    "textoVisual": "a → o → u",
+    "vogais": [
+      "a",
+      "o",
+      "u"
+    ],
+    "metaSegundos": 6,
+    "textoAudio": "Puxe o ar com calma e passe de á para ô e depois para u sem pausas.",
+    "dicaFala": "Comece com a boca aberta e vá arredondando os lábios suavemente até o u.",
+    "audioNormal": "/media/audio/vf-15_95b012.mp3",
+    "audioLento": "/media/audio/vf-15_95b012.mp3"
+  },
+  {
+    "id": "vf-16",
+    "modulo": "voz_folego",
+    "nivel": "moderado",
+    "subtipo": "transicao",
+    "titulo": "Transição i → e → a",
+    "textoVisual": "i → e → a",
+    "vogais": [
+      "i",
+      "e",
+      "a"
+    ],
+    "metaSegundos": 6,
+    "textoAudio": "Inspire leve e faça o caminho de i para ê abrindo até o á, num único sopro.",
+    "dicaFala": "Mantenha a mesma firmeza vocal enquanto abre gradualmente a mandíbula.",
+    "audioNormal": "/media/audio/vf-16_056f9e.mp3",
+    "audioLento": "/media/audio/vf-16_056f9e.mp3"
+  },
+  {
+    "id": "vf-17",
+    "modulo": "voz_folego",
+    "nivel": "moderado",
+    "subtipo": "transicao",
+    "titulo": "Transição u → o → a",
+    "textoVisual": "u → o → a",
+    "vogais": [
+      "u",
+      "o",
+      "a"
+    ],
+    "metaSegundos": 6,
+    "textoAudio": "Respire fundo e conecte u, ô e á bem aberto sem cortar a voz.",
+    "dicaFala": "Desfaça o biquinho devagar mantendo o som contínuo até o final.",
+    "audioNormal": "/media/audio/vf-17_2306fe.mp3",
+    "audioLento": "/media/audio/vf-17_2306fe.mp3"
+  },
+  {
+    "id": "vf-18",
+    "modulo": "voz_folego",
+    "nivel": "avancado",
+    "subtipo": "sustentada",
+    "titulo": "Vogal sustentada /a/ (10s)",
+    "textoVisual": "/a/ · 10s",
+    "vogais": [
+      "a"
+    ],
+    "metaSegundos": 10,
+    "textoAudio": "Inspire profundamente pelo nariz e sustente a vogal á firme por dez segundos.",
+    "dicaFala": "Controle a saída do ar com apoio abdominal leve e mantenha o tom constante.",
+    "audioNormal": "/media/audio/vf-18_d2518a.mp3",
+    "audioLento": "/media/audio/vf-18_d2518a.mp3"
+  },
+  {
+    "id": "vf-19",
+    "modulo": "voz_folego",
+    "nivel": "avancado",
+    "subtipo": "sustentada",
+    "titulo": "Vogal sustentada /u/ (10s)",
+    "textoVisual": "/u/ · 10s",
+    "vogais": [
+      "u"
+    ],
+    "metaSegundos": 10,
+    "textoAudio": "Encha os pulmões sem pressa e emita a vogal u estável por dez segundos.",
+    "dicaFala": "Conserve o biquinho suave sem deixar a voz tremer nos últimos segundos.",
+    "audioNormal": "/media/audio/vf-19_6f7c6c.mp3",
+    "audioLento": "/media/audio/vf-19_6f7c6c.mp3"
+  },
+  {
+    "id": "vf-20",
+    "modulo": "voz_folego",
+    "nivel": "avancado",
+    "subtipo": "sustentada",
+    "titulo": "Vogal sustentada /a/ (12s)",
+    "textoVisual": "/a/ · 12s",
+    "vogais": [
+      "a"
+    ],
+    "metaSegundos": 12,
+    "textoAudio": "Inspire com amplitude e sustente a vogal á limpa e firme por doze segundos.",
+    "dicaFala": "Economize o ar no início para chegar aos doze segundos com a mesma clareza.",
+    "audioNormal": "/media/audio/vf-20_012423.mp3",
+    "audioLento": "/media/audio/vf-20_012423.mp3"
+  },
+  {
+    "id": "vf-21",
+    "modulo": "voz_folego",
+    "nivel": "avancado",
+    "subtipo": "sustentada",
+    "titulo": "Fricativa /s/ longa (12s)",
+    "textoVisual": "/s/ · 12s",
+    "vogais": [
+      "s"
+    ],
+    "metaSegundos": 12,
+    "textoAudio": "Tome ar tranquilo e solte um sopro fino e contínuo no som do ésse por doze segundos.",
+    "dicaFala": "Mantenha a língua e os dentes estáveis para que o sopro não oscile.",
+    "audioNormal": "/media/audio/vf-21_fab02b.mp3",
+    "audioLento": "/media/audio/vf-21_fab02b.mp3"
+  },
+  {
+    "id": "vf-22",
+    "modulo": "voz_folego",
+    "nivel": "avancado",
+    "subtipo": "sustentada",
+    "titulo": "Fricativa /z/ longa (12s)",
+    "textoVisual": "/z/ · 12s",
+    "vogais": [
+      "z"
+    ],
+    "metaSegundos": 12,
+    "textoAudio": "Inspire bem e mantenha o som vibrado do zê constante por doze segundos.",
+    "dicaFala": "Combine sopro fino com vibração suave na garganta sem esforço.",
+    "audioNormal": "/media/audio/vf-22_03cadb.mp3",
+    "audioLento": "/media/audio/vf-22_03cadb.mp3"
+  },
+  {
+    "id": "vf-23",
+    "modulo": "voz_folego",
+    "nivel": "avancado",
+    "subtipo": "transicao",
+    "titulo": "Cinco vogais ligadas (a → e → i → o → u)",
+    "textoVisual": "a → e → i → o → u",
+    "vogais": [
+      "a",
+      "e",
+      "i",
+      "o",
+      "u"
+    ],
+    "metaSegundos": 10,
+    "textoAudio": "Inspire com calma e ligue todas as cinco vogais em uma só expiração: á, ê, i, ô e u.",
+    "dicaFala": "Dedique cerca de dois segundos a cada vogal mantendo o volume estável.",
+    "audioNormal": "/media/audio/vf-23_1f2fd1.mp3",
+    "audioLento": "/media/audio/vf-23_1f2fd1.mp3"
+  },
+  {
+    "id": "vf-24",
+    "modulo": "voz_folego",
+    "nivel": "avancado",
+    "subtipo": "transicao",
+    "titulo": "Cinco vogais reversas (u → o → i → e → a)",
+    "textoVisual": "u → o → i → e → a",
+    "vogais": [
+      "u",
+      "o",
+      "i",
+      "e",
+      "a"
+    ],
+    "metaSegundos": 10,
+    "textoAudio": "Tome bom fôlego e percorra as cinco vogais ligadas de trás para frente: u, ô, i, ê e á.",
+    "dicaFala": "Não faça pausas entre as trocas de posição dos lábios e da língua.",
+    "audioNormal": "/media/audio/vf-24_1825a6.mp3",
+    "audioLento": "/media/audio/vf-24_1825a6.mp3"
+  },
+  {
+    "id": "vf-25",
+    "modulo": "voz_folego",
+    "nivel": "avancado",
+    "subtipo": "rampa",
+    "titulo": "Rampa de controle em /a/ (10s)",
+    "textoVisual": "/a/ suave → firme → suave",
+    "vogais": [
+      "a"
+    ],
+    "metaSegundos": 10,
+    "textoAudio": "Comece a vogal á bem suave, aumente para firme no meio e volte ao suave no fim.",
+    "dicaFala": "Controle o apoio respiratório para variar o volume sem quebrar o som.",
+    "audioNormal": "/media/audio/vf-25_c19321.mp3",
+    "audioLento": "/media/audio/vf-25_c19321.mp3"
+  }
+]

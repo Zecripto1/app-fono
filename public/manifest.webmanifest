@@ -1,0 +1,10 @@
+{
+  "name": "Voz Serena — Neuro-Tech Fono",
+  "short_name": "Voz Serena",
+  "description": "Exercícios e jogos de fala e articulação em Português do Brasil.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060A13",
+  "theme_color": "#060A13",
+  "lang": "pt-BR"
+}

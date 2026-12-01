@@ -1,0 +1,97 @@
+name: Build APK Release Blindado
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build-apk:
+    name: Build Android Release APK
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout do repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Configurar Java 21 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+
+      - name: Instalar dependências
+        run: npm ci || npm install
+
+      - name: Compilar Web e sincronizar Capacitor Android
+        run: |
+          npm run build
+          npx cap sync android
+
+      - name: Configurar assinatura Release (Secrets ou Keystore temporária)
+        env:
+          SECRET_KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          SECRET_KEYSTORE_PASS: ${{ secrets.KEYSTORE_PASSWORD }}
+          SECRET_KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          SECRET_KEY_PASS: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          KEYSTORE_FILE="${{ runner.temp }}/release.keystore"
+          if [ -n "$SECRET_KEYSTORE_B64" ] && [ -n "$SECRET_KEYSTORE_PASS" ] && [ -n "$SECRET_KEY_ALIAS" ] && [ -n "$SECRET_KEY_PASS" ]; then
+            printf '%s' "$SECRET_KEYSTORE_B64" | base64 --decode > "$KEYSTORE_FILE"
+            {
+              echo "KEYSTORE_PATH=$KEYSTORE_FILE"
+              echo "KEYSTORE_PASSWORD=$SECRET_KEYSTORE_PASS"
+              echo "KEY_ALIAS=$SECRET_KEY_ALIAS"
+              echo "KEY_PASSWORD=$SECRET_KEY_PASS"
+            } >> "$GITHUB_ENV"
+          else
+            FALLBACK_PASS="falaclara-ci-release-2026"
+            FALLBACK_ALIAS="falaclara"
+            (
+              cd "${{ runner.temp }}"
+              keytool -genkeypair -v \
+                -keystore release.keystore \
+                -alias "$FALLBACK_ALIAS" \
+                -keyalg RSA \
+                -keysize 2048 \
+                -validity 10000 \
+                -storepass "$FALLBACK_PASS" \
+                -keypass "$FALLBACK_PASS" \
+                -dname "CN=Fala Clara, OU=Mobile, O=FalaClara, L=Sao Paulo, ST=SP, C=BR"
+            )
+            {
+              echo "KEYSTORE_PATH=$KEYSTORE_FILE"
+              echo "KEYSTORE_PASSWORD=$FALLBACK_PASS"
+              echo "KEY_ALIAS=$FALLBACK_ALIAS"
+              echo "KEY_PASSWORD=$FALLBACK_PASS"
+            } >> "$GITHUB_ENV"
+          fi
+
+      - name: Gerar APK Release com R8/ProGuard
+        run: |
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleRelease
+
+      - name: Preparar APK final renomeado
+        run: |
+          APK_ORIG="android/app/build/outputs/apk/release/app-release.apk"
+          if [ ! -f "$APK_ORIG" ]; then
+            echo "APK Release não encontrado em $APK_ORIG"
+            exit 1
+          fi
+          cp "$APK_ORIG" "${{ runner.temp }}/FalaClara-seguro.apk"
+
+      - name: Publicar FalaClara-seguro.apk
+        uses: actions/upload-artifact@v4
+        with:
+          name: FalaClara-seguro.apk
+          path: ${{ runner.temp }}/FalaClara-seguro.apk
+          if-no-files-found: error
